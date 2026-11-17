@@ -338,3 +338,43 @@ html {
     transform: translateY(0);
   }
 }
+
+
+@media (max-width: 992px) {
+  #product-card{
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .contact-grid{
+    grid-template-columns: 1fr;
+    gap: 24px;;
+  }
+} 
+@media (max-width: 650px){
+  #product-card{
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+  .contact-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap:24px;
+    padding: 20px 18px;
+  }
+  header{
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+    border-radius: 10px;
+    margin: 6px;
+    padding: 12px 13px;
+  }
+  header nav ul{
+    justify-content: center;
+    gap: 6px;
+  }
+  hero h1{
+    font-size: 1.5 ram;
+  }
+}
